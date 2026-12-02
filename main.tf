@@ -24,6 +24,6 @@ resource "aws_instance" "example" {
   region = "eu-central-1"
 
   tags = {
-    vaUCID = "HelloWorld"
+    name = "HelloWorld"
   }
 }
