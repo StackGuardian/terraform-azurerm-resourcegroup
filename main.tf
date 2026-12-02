@@ -9,9 +9,5 @@ resource "azurerm_resource_group" "main" {
 }
 
 resource "null_resource" "nada" {
-tags = {
-    vaUCID         = var.app
-    environment = var.environment
-    creator     = var.creator
-  }
+
 }
